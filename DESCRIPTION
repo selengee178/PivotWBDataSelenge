@@ -1,0 +1,18 @@
+Package: PivotWBDataSelenge
+Title: Pivot World Bank Data to Long Format
+Version: 0.1.0
+Authors@R: person("Selenge", "Bat-Erdene", email = "selengee178@gmail.com", role = c("aut", "cre"))
+Description: Converts World Bank health data from wide to long format using a CSV file input or the included maternal mortality example dataset.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    dplyr,
+    tidyr
+Suggests: 
+    testthat (>= 3.0.0)
+Depends: 
+    R (>= 3.5)
+LazyData: true
+RoxygenNote: 7.3.3
+Config/testthat/edition: 3
