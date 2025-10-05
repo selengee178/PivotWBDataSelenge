@@ -16,3 +16,5 @@ Depends:
 LazyData: true
 RoxygenNote: 7.3.3
 Config/testthat/edition: 3
+URL: https://github.com/selengee178/PivotWBDataSelenge
+BugReports: https://github.com/selengee178/PivotWBDataSelenge/issues
